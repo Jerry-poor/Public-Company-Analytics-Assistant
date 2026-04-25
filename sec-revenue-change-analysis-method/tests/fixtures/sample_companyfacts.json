@@ -1,0 +1,112 @@
+{
+  "cik": 320193,
+  "entityName": "Apple Inc.",
+  "facts": {
+    "us-gaap": {
+      "Revenues": {
+        "units": {
+          "USD": [
+            {
+              "form": "10-Q",
+              "frame": "CY2022Q4",
+              "filed": "2023-02-02",
+              "val": 95000000000
+            },
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q2",
+              "filed": "2023-08-04",
+              "val": 80000000000
+            },
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q3",
+              "filed": "2023-10-20",
+              "val": 89000000000
+            },
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q3",
+              "filed": "2023-11-03",
+              "val": 90000000000
+            },
+            {
+              "form": "10-K",
+              "frame": "CY2023Q4",
+              "filed": "2024-02-02",
+              "val": 110000000000
+            },
+            {
+              "form": "8-K",
+              "frame": "CY2024Q1",
+              "filed": "2024-04-01",
+              "val": 999999999999
+            }
+          ],
+          "EUR": [
+            {
+              "form": "10-Q",
+              "frame": "CY2024Q1",
+              "filed": "2024-05-01",
+              "val": 999999999999
+            }
+          ]
+        }
+      },
+      "GrossProfit": {
+        "units": {
+          "USD": [
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q3",
+              "filed": "2023-11-03",
+              "val": 36000000000
+            },
+            {
+              "form": "10-K",
+              "frame": "CY2023Q4",
+              "filed": "2024-02-02",
+              "val": 50000000000
+            }
+          ]
+        }
+      },
+      "OperatingIncomeLoss": {
+        "units": {
+          "USD": [
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q3",
+              "filed": "2023-11-03",
+              "val": 18000000000
+            },
+            {
+              "form": "10-K",
+              "frame": "CY2023Q4",
+              "filed": "2024-02-02",
+              "val": 27500000000
+            }
+          ]
+        }
+      },
+      "NetIncomeLoss": {
+        "units": {
+          "USD": [
+            {
+              "form": "10-Q",
+              "frame": "CY2023Q3",
+              "filed": "2023-11-03",
+              "val": 14400000000
+            },
+            {
+              "form": "10-K",
+              "frame": "CY2023Q4",
+              "filed": "2024-02-02",
+              "val": 25300000000
+            }
+          ]
+        }
+      }
+    }
+  }
+}
